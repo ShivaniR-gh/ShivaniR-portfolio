@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivani R | Java Backend Developer</title>
+
+  <!-- Bootstrap Grid only -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap-grid.min.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function () {
+    emailjs.init("YOUR_PUBLIC_KEY");
+  })();
+</script>
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">Shivani R</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="assets/resume.pdf" target="_blank" class="nav-btn">
+          Resume
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6 hero-text">
+        <p class="portfolio-title">SHIVANI PORTFOLIO</p>
+
+        <h1>
+          Java Backend Developer<br />
+          building <span>scalable</span> systems
+        </h1>
+
+        <p>
+          I design clean REST APIs, layered architectures, and
+          database-driven applications using Java, Spring Boot,
+          JPA, and MySQL. Focused on reliability and real-world use cases.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-main">View Projects</a>
+          <a href="assets/resume.pdf" target="_blank" class="btn-outline">
+            Download Resume
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 hero-visual">
+        <div class="image-wrapper">
+          <img src="assets/shivani.jpeg" alt="Shivani R">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section alt">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <p class="about-text">
+      I am an MCA student and Java Backend Developer with hands-on experience
+      in building backend systems using Spring Boot and MySQL.
+      I enjoy writing structured code, following layered architecture,
+      and designing APIs that are easy to maintain and scale.
+    </p>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-card main-project">
+      <h3>Coffee Shop Management System</h3>
+      <p class="tech">
+        Java · Spring Boot · REST APIs · JPA · MySQL
+      </p>
+      <ul>
+        <li>Developed backend modules for customers, menu items, and orders</li>
+        <li>Implemented 10+ REST APIs following proper HTTP standards</li>
+        <li>Applied layered architecture with validation and exception handling</li>
+        <li>Tested APIs using Postman</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h3>IPL Bidding System</h3>
+      <p class="tech">Java · OOP · Collections</p>
+      <p>
+        Console-based application focused on object-oriented design
+        and business logic implementation.
+      </p>
+      <a
+        href="https://github.com/ShivaniR-gh/IPL-Betting-Systm"
+        target="_blank"
+        class="project-link"
+      >
+        View on GitHub →
+      </a>
+    </div>
+
+    <div class="project-card">
+      <h3>Lodge & Restaurant Management Application</h3>
+      <p class="tech">Java · JDBC · MySQL</p>
+      <p>
+        Java application implementing JDBC connectivity with
+        database-driven CRUD operations.
+      </p>
+      <a
+        href="https://github.com/ShivaniR-gh/Lodge-Restaurant-Management-Application"
+        target="_blank"
+        class="project-link"
+      >
+        View on GitHub →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FEEDBACK ================= -->
+<!-- ================= FEEDBACK ================= -->
+<section id="feedback" class="section alt">
+  <div class="container">
+    <h2 class="section-title">Leave Your Feedback</h2>
+
+    <div class="feedback-form">
+      <form id="feedbackForm">
+        <input type="text" name="name" placeholder="Your name (optional)" />
+        <input type="email" name="email" placeholder="Your email (optional)" />
+        <textarea name="message" placeholder="Your feedback" required></textarea>
+        <button type="submit">Send Feedback</button>
+      </form>
+
+      <p id="feedbackStatus"></p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section center">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-box">
+      <p><strong>Email:</strong> shivani53286@gmail.com</p>
+      <p><strong>Phone:</strong> +91 8867582038</p>
+      <p><strong>Location:</strong> Bengaluru, India</p>
+
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/shivani-r-6345a9278" target="_blank">
+          LinkedIn
+        </a>
+        <a href="https://github.com/ShivaniR-gh" target="_blank">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
